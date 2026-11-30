@@ -23,6 +23,12 @@ Max/MSP external and Python tools for recognizing instrumental playing technique
 <b>Repository:</b> <a href="https://github.com/nbrochec/ipt_tilde" target="_blank">ipt_tilde</a>
 </p>
 
+<h4>ipt~ for Pure Data</h4>
+<p style="font-size: 90%;">
+Port of the ipt~ external to Pure Data for real-time instrumental playing technique recognition.<br>
+<b>Repository:</b> <a href="https://github.com/nbrochec/ipt_pd" target="_blank">ipt_pd</a>
+</p>
+
 <h4>Classification Model Training Toolkit for Real-Time Electric Guitar IPT Recognition</h4>
 <p style="font-size: 90%;">
 Python-based toolkit for training electric guitar playing technique classifiers. Accompanying material of our NIME 2025 paper.<br>
