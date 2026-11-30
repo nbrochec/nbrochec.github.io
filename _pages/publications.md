@@ -13,7 +13,7 @@ author_profile: true
 
 <p style="font-size: 90%;">
 <a href="https://hal.science/tel-05503298" target="_blank"><b>Advancing Human-Computer Interaction in Mixed Music: A Deep Learning Approach to Real-Time Instrumental Playing Technique Recognition</b></a><br>
-<i>Musicology and performing arts. Tokyo University of the Arts, 2026. English.</i>
+<i>Machine Learning. Tokyo University of the Arts, 2026. English.</i>
 </p>
 
 <h4>2025</h4>
