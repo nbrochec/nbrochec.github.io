@@ -9,9 +9,19 @@ Paper presentation at international conferences are not included.
 
 <h4>2026</h4>
 <p style="font-size: 90%;">
+<b>Bridging the Worlds: My Personal Approach to Mixed Music</b><br>
+<i>Invited talk on my compositional approach to mixed music, presented at Showa University of Music. Kawasaki, Japan.</i>
+</p>
+
+<p style="font-size: 90%;">
+<b>IPT~ and Somax2 Workshops at IRCAM Music Composition Cursus</b><br>
+<i>Taught to the students of the IRCAM Composition and Computer Music Cursus. Paris, France.</i>
+</p>
+
+<p style="font-size: 90%;">
 <b>Real-time Instrumental Playing Techniques Recognition and Beyond</b><br>
 <i>Presented during the bi-annual IRCAM Research Council. Invited figures: Yann LeCun, Jonathan Berger (Stanford), Bertrand Braunschweig (INRIA), Thierry Dutoit (Mons University). Paris, France.</i>
-</p>
+</p>/
 
 <p style="font-size: 90%;">
 <b>Advancing Human-Machine Interactions in Music Co-Creativity</b><br>
