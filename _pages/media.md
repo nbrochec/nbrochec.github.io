@@ -8,18 +8,18 @@ author_profile: true
 <h4>Videos</h4>
 
 <p style="font-size: 90%;">
-<b>Introduction to ipt~</b><br>
-<iframe width="560" height="315" src="https://reachcloud.ircam.fr/index.php/s/gSSGoLfQDYBEent?openfile=true" frameborder="0" allowfullscreen></iframe>
+<b>IPT Tutorial: Getting Started</b><br>
+<iframe width="560" height="315" src="https://youtu.be/SyAJ3to0ohM" frameborder="0" allowfullscreen></iframe>
 </p>
 
 <p style="font-size: 90%;">
-<b>How to train your own IPT models</b><br>
-<iframe width="560" height="315" src="https://reachcloud.ircam.fr/index.php/s/wBbKaSmLs74MAQc?dir=/&editing=false&openfile=true" frameborder="0" allowfullscreen></iframe>
+<b>IPT Tutorial: How to train your own IPT models</b><br>
+<iframe width="560" height="315" src="https://youtu.be/VKHeQ4hp29s" frameborder="0" allowfullscreen></iframe>
 </p>
 
 <p style="font-size: 90%;">
 <b>Demonstration with ipt~</b><br>
-<iframe width="560" height="315" src="https://reachcloud.ircam.fr/index.php/s/TEsMcZccaYHBYTr?openfile=true" frameborder="0" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://youtu.be/w6blETQtTJE" frameborder="0" allowfullscreen></iframe>
 </p>
 
 <p style="font-size: 90%;">
