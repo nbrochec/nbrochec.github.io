@@ -21,7 +21,7 @@ Paper presentation at international conferences are not included.
 <p style="font-size: 90%;">
 <b>Real-time Instrumental Playing Techniques Recognition and Beyond</b><br>
 <i>Presented during the bi-annual IRCAM Research Council. Invited figures: Yann LeCun, Jonathan Berger (Stanford), Bertrand Braunschweig (INRIA), Thierry Dutoit (Mons University). Paris, France.</i>
-</p>/
+</p>
 
 <p style="font-size: 90%;">
 <b>Advancing Human-Machine Interactions in Music Co-Creativity</b><br>
