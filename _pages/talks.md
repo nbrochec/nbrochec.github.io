@@ -9,6 +9,11 @@ Paper presentation at international conferences are not included.
 
 <h4>2026</h4>
 <p style="font-size: 90%;">
+<b>Real-time Recognition of Instrumental Playing Techniques using Deep Convolutional Neural Networks</b><br>
+<i>CTRL+SOUND: Neural Audio Workshop, poster presentation. Ircam, Paris, France.</i>
+</p>
+
+<p style="font-size: 90%;">
 <b>Bridging the Two Worlds: My Personal Approach to Mixed Music</b><br>
 <i>Invited talk on my compositional approach to mixed music, presented at Showa University of Music. Kawasaki, Japan.</i>
 </p>
@@ -20,7 +25,7 @@ Paper presentation at international conferences are not included.
 
 <p style="font-size: 90%;">
 <b>Real-time Instrumental Playing Techniques Recognition and Beyond</b><br>
-<i>Presented during the bi-annual IRCAM Research Council. Invited figures: Yann LeCun, Jonathan Berger (Stanford), Bertrand Braunschweig (INRIA), Thierry Dutoit (Mons University). Paris, France.</i>
+<i>Presented during the bi-annual IRCAM Research Council. Invited figures: Yann LeCun (AMI Labs), Jonathan Berger (Stanford), Bertrand Braunschweig (INRIA), Thierry Dutoit (Mons University). Paris, France.</i>
 </p>
 
 <p style="font-size: 90%;">
