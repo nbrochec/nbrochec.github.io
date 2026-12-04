@@ -9,7 +9,7 @@ Paper presentation at international conferences are not included.
 
 <h4>2026</h4>
 <p style="font-size: 90%;">
-<b>Bridging the Worlds: My Personal Approach to Mixed Music</b><br>
+<b>Bridging the Two Worlds: My Personal Approach to Mixed Music</b><br>
 <i>Invited talk on my compositional approach to mixed music, presented at Showa University of Music. Kawasaki, Japan.</i>
 </p>
 
