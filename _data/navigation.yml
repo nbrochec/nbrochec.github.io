@@ -8,12 +8,8 @@ main:
     url: /talks/
   - title: "Teaching"
     url: /teaching/
-  - title: "Code"
-    url: /code/
-  - title: "Datasets"
-    url: /datasets/
-  - title: "Media"
-    url: /media/
+  - title: "Resources"
+    url: /resources/
   - title: "Music"
     url: https://nicolasbrochec.com
   # - title: "Quick-Start Guide"
