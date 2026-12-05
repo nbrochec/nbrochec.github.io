@@ -33,6 +33,15 @@
     font-size: 1em;
     margin-bottom: 0.25em;
   }
+
+  /* the page is already at 80%: don't shrink its tables twice */
+  .pub-table {
+    font-size: 100%;
+  }
+
+  td.size {
+    white-space: nowrap;
+  }
 }
 
 /* Publications table */

@@ -3,6 +3,7 @@ layout: single
 title: "Resources"
 permalink: /resources/
 author_profile: true
+classes: wide
 ---
 
 <div class="resources-page">
@@ -13,69 +14,71 @@ author_profile: true
 
 <h2 id="software">Software</h2>
 
-<h4>IPT C API</h4>
-<p>
-A C API for real-time Instrumental Playing Technique (IPT) classification.<br>
-<b>Repository:</b> <a href="https://github.com/nbrochec/libipt" target="_blank">libipt</a>
-</p>
-
-<h4>Classification Model Training Toolkit for Real-Time IPT Recognition</h4>
-<p>
-Python-based toolkit for training playing technique classifiers. Includes data augmentation, preprocessing, model training, and export to <code>.ts</code> format.<br>
-<b>Repository:</b> <a href="https://github.com/nbrochec/ipt_recognition" target="_blank">ipt_recognition</a>
-</p>
-
-<h4>ipt~ : Real-Time Instrumental Playing Techniques Recognition Max/MSP External</h4>
-<p>
-Max/MSP external and Python tools for recognizing instrumental playing techniques in real-time.<br>
-<b>Repository:</b> <a href="https://github.com/nbrochec/ipt_tilde" target="_blank">ipt_tilde</a>
-</p>
-
-<h4>ipt~ for Pure Data</h4>
-<p>
-Port of the ipt~ external to Pure Data for real-time instrumental playing technique recognition.<br>
-<b>Repository:</b> <a href="https://github.com/nbrochec/ipt_pd" target="_blank">ipt_pd</a>
-</p>
-
-<h4>Classification Model Training Toolkit for Real-Time Electric Guitar IPT Recognition</h4>
-<p>
-Python-based toolkit for training electric guitar playing technique classifiers. Accompanying material of our NIME 2025 paper.<br>
-<b>Repository:</b> <a href="https://github.com/nbrochec/nime2025" target="_blank">nime2025</a>
-</p>
-
-<h4>Flute Physical Modelling</h4>
-<p>
-Python-based and Max-based tools for physical modelling of the flute.<br>
-<b>Repository:</b> <a href="https://github.com/nbrochec/flute-physical-modelling" target="_blank">flute-physical-modelling</a>
-</p>
+<table class="pub-table">
+<thead>
+<tr><th>Name</th><th>Description</th><th>Resources</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><b>IPT C API</b></td>
+<td>A C API for real-time Instrumental Playing Technique (IPT) classification.</td>
+<td class="links"><a href="https://github.com/nbrochec/libipt" target="_blank" title="Code (GitHub): libipt" aria-label="Code (GitHub)"><i class="fab fa-github"></i></a></td>
+</tr>
+<tr>
+<td><b>Classification Model Training Toolkit for Real-Time IPT Recognition</b></td>
+<td>Python-based toolkit for training playing technique classifiers. Includes data augmentation, preprocessing, model training, and export to <code>.ts</code> format.</td>
+<td class="links"><a href="https://github.com/nbrochec/ipt_recognition" target="_blank" title="Code (GitHub): ipt_recognition" aria-label="Code (GitHub)"><i class="fab fa-github"></i></a></td>
+</tr>
+<tr>
+<td><b>ipt~ : Real-Time Instrumental Playing Techniques Recognition Max/MSP External</b></td>
+<td>Max/MSP external and Python tools for recognizing instrumental playing techniques in real-time.</td>
+<td class="links"><a href="https://github.com/nbrochec/ipt_tilde" target="_blank" title="Code (GitHub): ipt_tilde" aria-label="Code (GitHub)"><i class="fab fa-github"></i></a></td>
+</tr>
+<tr>
+<td><b>ipt~ for Pure Data</b></td>
+<td>Port of the ipt~ external to Pure Data for real-time instrumental playing technique recognition.</td>
+<td class="links"><a href="https://github.com/nbrochec/ipt_pd" target="_blank" title="Code (GitHub): ipt_pd" aria-label="Code (GitHub)"><i class="fab fa-github"></i></a></td>
+</tr>
+<tr>
+<td><b>Classification Model Training Toolkit for Real-Time Electric Guitar IPT Recognition</b></td>
+<td>Python-based toolkit for training electric guitar playing technique classifiers. Accompanying material of our NIME 2025 paper.</td>
+<td class="links"><a href="https://github.com/nbrochec/nime2025" target="_blank" title="Code (GitHub): nime2025" aria-label="Code (GitHub)"><i class="fab fa-github"></i></a></td>
+</tr>
+<tr>
+<td><b>Flute Physical Modelling</b></td>
+<td>Python-based and Max-based tools for physical modelling of the flute.</td>
+<td class="links"><a href="https://github.com/nbrochec/flute-physical-modelling" target="_blank" title="Code (GitHub): flute-physical-modelling" aria-label="Code (GitHub)"><i class="fab fa-github"></i></a></td>
+</tr>
+</tbody>
+</table>
 
 <h2 id="datasets">Datasets</h2>
 
-<h4>T-IPT: Trumpet Instrumental Playing Techniques Dataset</h4>
-
-<p>
-A dataset of 25 trumpet playing techniques, from ordinary playing to extended techniques (slap tongue, multiphonics, valve noises, glissandi, trills), recorded with two players, with and without harmon mute, using five microphones at different distances. Includes manually validated pitch annotations.<br>
-<b>Size:</b> 2.8 GB (9,946 recordings, ~6.2 hours)<br>
-<b>Download:</b> <a href="https://doi.org/10.5281/zenodo.23370722" target="_blank">Zenodo</a>
-</p>
-
-<h4>EG-IPT: Electric Guitar Instrumental Playing Techniques Dataset</h4>
-
-<p>
-A dataset of electric guitar instrumental playing techniques recorded with multiple pickup configurations and microphones.<br>
-<b>Presented in:</b> NIME 2025<br>
-<b>Size:</b> 30 GB (52,320 recordings, ~28.4 hours)<br>
-<b>Download:</b> <a href="https://doi.org/10.5281/zenodo.15205644" target="_blank">Zenodo</a>
-</p>
-
-<h4>GFDatabase: Flute Instrumental Playing Techniques Dataset</h4>
-
-<p>
-A dataset of flute playing techniques recorded using multiple microphones and two players (professional and semi-professional).<br>
-<b>Presented in:</b> ICMC 2024<br>
-<b>Size:</b> 3 GB (6,900 recordings, ~3 hours)<br>
-<b>Download:</b> <a href="https://doi.org/10.5281/zenodo.14712391" target="_blank">Zenodo</a>
-</p>
+<table class="pub-table">
+<thead>
+<tr><th>Name</th><th>Description</th><th>Size</th><th>Resources</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><b>T-IPT: Trumpet Instrumental Playing Techniques Dataset</b></td>
+<td>A dataset of 25 trumpet playing techniques, from ordinary playing to extended techniques (slap tongue, multiphonics, valve noises, glissandi, trills), recorded with two players, with and without harmon mute, using five microphones at different distances. Includes manually validated pitch annotations.</td>
+<td class="size">2.8 GB<br>9,946 recordings<br>~6.2 hours</td>
+<td class="links"><a href="https://doi.org/10.5281/zenodo.23370722" target="_blank" title="Download (Zenodo)" aria-label="Download (Zenodo)"><i class="fas fa-database"></i></a></td>
+</tr>
+<tr>
+<td><b>EG-IPT: Electric Guitar Instrumental Playing Techniques Dataset</b></td>
+<td>A dataset of electric guitar instrumental playing techniques recorded with multiple pickup configurations and microphones.</td>
+<td class="size">30 GB<br>52,320 recordings<br>~28.4 hours</td>
+<td class="links"><a href="https://doi.org/10.5281/zenodo.15205644" target="_blank" title="Download (Zenodo)" aria-label="Download (Zenodo)"><i class="fas fa-database"></i></a></td>
+</tr>
+<tr>
+<td><b>GFDatabase: Flute Instrumental Playing Techniques Dataset</b></td>
+<td>A dataset of flute playing techniques recorded using multiple microphones and two players (professional and semi-professional).</td>
+<td class="size">3 GB<br>6,900 recordings<br>~3 hours</td>
+<td class="links"><a href="https://doi.org/10.5281/zenodo.14712391" target="_blank" title="Download (Zenodo)" aria-label="Download (Zenodo)"><i class="fas fa-database"></i></a></td>
+</tr>
+</tbody>
+</table>
 
 <h2 id="videos">Videos</h2>
 
