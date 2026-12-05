@@ -24,7 +24,7 @@ title                    : "Nicolas Brochec"
 title_separator          : # "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Nicolas Brochec"
-description              : "Researcher and composer in computer music"
+description              : "Researcher at IRCAM, Contemporary Music Composer"
 url                      : "https://nbrochec.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "nbrochec/nbrochec.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -118,7 +118,7 @@ analytics:
 author:
   name             : "Nicolas Brochec"
   avatar           : "/assets/images/avatar.jpeg" # path of avatar image, e.g. "/assets/images/avatar.jpeg"
-  bio              : "Researcher at IRCAM and Composer in Computer Music" # "I am an **amazing** person."
+  bio              : "Researcher at IRCAM, Contemporary Music Composer" # "I am an **amazing** person."
   location         : "Tokyo, Japan"
   email            :
   links:
