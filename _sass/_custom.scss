@@ -1,5 +1,10 @@
 /* Site-specific styles, shared by the night (main.scss) and day (main-light.scss) themes */
 
+/* Smaller top menu (the theme scales it up to 22px on large screens) */
+.masthead__inner-wrap {
+  font-size: 0.8em;
+}
+
 /* Day/night toggle button in the masthead */
 .theme-toggle {
   background: none;

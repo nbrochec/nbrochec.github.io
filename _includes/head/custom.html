@@ -7,15 +7,16 @@
     var saved = null;
     try { saved = localStorage.getItem('theme'); } catch (e) {}
     var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var v = '?v={{ site.time | date: "%s" }}';
     var css = {
-      dark: '{{ "/assets/css/main.css" | relative_url }}',
-      light: '{{ "/assets/css/main-light.css" | relative_url }}'
+      dark: '{{ "/assets/css/main.css" | relative_url }}' + v,
+      light: '{{ "/assets/css/main-light.css" | relative_url }}' + v
     };
-    var link = document.querySelector('link[rel="stylesheet"][href$="/assets/css/main.css"]');
+    var link = document.querySelector('link[rel="stylesheet"][href*="/assets/css/main.css"]');
 
     function setIcon() {
       var icon = document.getElementById('theme-icon');
-      if (icon) icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+      if (icon) icon.className = (theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon') + ' fa-fw';
     }
     function apply() {
       if (link) link.href = css[theme];

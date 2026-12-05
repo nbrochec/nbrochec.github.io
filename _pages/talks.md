@@ -3,6 +3,7 @@ layout: single
 title: "Talks"
 permalink: /talks/
 author_profile: true
+classes: wide
 ---
 
 Paper presentation at international conferences are not included.
