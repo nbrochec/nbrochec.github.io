@@ -10,7 +10,7 @@ Paper presentation at international conferences are not included.
 <h4>2026</h4>
 <p style="font-size: 90%;">
 <b>Real-time Recognition of Instrumental Playing Techniques using Deep Convolutional Neural Networks</b><br>
-<i>CTRL+SOUND: Neural Audio Workshop, poster presentation. IRCAM, Paris, France.</i>
+<i><a href="https://www.ircam.fr/fr/events/ctrl-sound" target="_blank">CTRL+SOUND: Neural Audio Workshop</a>, poster presentation. IRCAM, Paris, France</i>
 </p>
 
 <p style="font-size: 90%;">
