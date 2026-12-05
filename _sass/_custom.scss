@@ -13,6 +13,11 @@
   &:hover {
     opacity: 1;
   }
+
+  /* no focus box after a mouse click; keep it for keyboard navigation */
+  &:focus:not(:focus-visible) {
+    outline: none;
+  }
 }
 
 /* Publications table */
