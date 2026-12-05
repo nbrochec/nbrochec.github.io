@@ -82,29 +82,37 @@ classes: wide
 
 <h2 id="videos">Videos</h2>
 
-<p>
-<b>IPT Tutorial 1: Installation &amp; Walkthrough</b><br>
-<span style="display: block; max-width: 560px;"><iframe width="560" height="315" src="https://www.youtube.com/embed/SyAJ3to0ohM" frameborder="0" allowfullscreen></iframe></span>
-</p>
-
-<p>
-<b>IPT Tutorial 2: Train your IPT models</b><br>
-<span style="display: block; max-width: 560px;"><iframe width="560" height="315" src="https://www.youtube.com/embed/VKHeQ4hp29s" frameborder="0" allowfullscreen></iframe></span>
-</p>
-
-<p>
-<b>IPT: Demo Video</b><br>
-<span style="display: block; max-width: 560px;"><iframe width="560" height="315" src="https://www.youtube.com/embed/w6blETQtTJE" frameborder="0" allowfullscreen></iframe></span>
-</p>
-
-<p>
-<b>Real-Time E-Guitar Playing Techniques Recognition</b><br>
-<span style="display: block; max-width: 560px;"><iframe width="560" height="315" src="https://www.youtube.com/embed/PFiWNnOd-vg" frameborder="0" allowfullscreen></iframe></span>
-</p>
-
-<p>
-<b>Interactive Music Co-Creation with a Flute Technique-Aware System</b><br>
-<span style="display: block; max-width: 560px;"><iframe width="560" height="315" src="https://www.youtube.com/embed/OzNZkECfB7c" frameborder="0" allowfullscreen></iframe></span>
-</p>
+<table class="pub-table">
+<thead>
+<tr><th>Video</th><th>Title</th><th>Related</th></tr>
+</thead>
+<tbody>
+<tr>
+<td class="thumb"><a class="video-thumb" href="https://www.youtube.com/watch?v=SyAJ3to0ohM" target="_blank" title="Watch on YouTube"><img src="https://img.youtube.com/vi/SyAJ3to0ohM/mqdefault.jpg" alt="IPT Tutorial 1: Installation &amp; Walkthrough" loading="lazy"><i class="fas fa-play"></i></a></td>
+<td><b>IPT Tutorial 1: Installation &amp; Walkthrough</b></td>
+<td><a href="https://github.com/nbrochec/ipt_tilde" target="_blank">ipt~</a></td>
+</tr>
+<tr>
+<td class="thumb"><a class="video-thumb" href="https://www.youtube.com/watch?v=VKHeQ4hp29s" target="_blank" title="Watch on YouTube"><img src="https://img.youtube.com/vi/VKHeQ4hp29s/mqdefault.jpg" alt="IPT Tutorial 2: Train your IPT models" loading="lazy"><i class="fas fa-play"></i></a></td>
+<td><b>IPT Tutorial 2: Train your IPT models</b></td>
+<td><a href="https://github.com/nbrochec/ipt_tilde" target="_blank">ipt~</a> · <a href="https://github.com/nbrochec/ipt_recognition" target="_blank">ipt_recognition</a></td>
+</tr>
+<tr>
+<td class="thumb"><a class="video-thumb" href="https://www.youtube.com/watch?v=w6blETQtTJE" target="_blank" title="Watch on YouTube"><img src="https://img.youtube.com/vi/w6blETQtTJE/mqdefault.jpg" alt="IPT: Demo Video" loading="lazy"><i class="fas fa-play"></i></a></td>
+<td><b>IPT: Demo Video</b></td>
+<td><a href="https://github.com/nbrochec/ipt_tilde" target="_blank">ipt~</a></td>
+</tr>
+<tr>
+<td class="thumb"><a class="video-thumb" href="https://www.youtube.com/watch?v=PFiWNnOd-vg" target="_blank" title="Watch on YouTube"><img src="https://img.youtube.com/vi/PFiWNnOd-vg/mqdefault.jpg" alt="Real-Time E-Guitar Playing Techniques Recognition" loading="lazy"><i class="fas fa-play"></i></a></td>
+<td><b>Real-Time E-Guitar Playing Techniques Recognition</b></td>
+<td><a href="https://hal.science/hal-05061680" target="_blank">NIME 2025</a> · <a href="https://doi.org/10.5281/zenodo.15205644" target="_blank">EG-IPT</a></td>
+</tr>
+<tr>
+<td class="thumb"><a class="video-thumb" href="https://www.youtube.com/watch?v=OzNZkECfB7c" target="_blank" title="Watch on YouTube"><img src="https://img.youtube.com/vi/OzNZkECfB7c/mqdefault.jpg" alt="Interactive Music Co-Creation with a Flute Technique-Aware System" loading="lazy"><i class="fas fa-play"></i></a></td>
+<td><b>Interactive Music Co-Creation with a Flute Technique-Aware System</b></td>
+<td><a href="https://hal.science/hal-05061669" target="_blank">ICMC 2025</a></td>
+</tr>
+</tbody>
+</table>
 
 </div>
