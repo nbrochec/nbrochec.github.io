@@ -25,6 +25,16 @@
   }
 }
 
+/* Resources page: same text size as the publications/talks tables */
+.resources-page {
+  font-size: 80%;
+
+  h4 {
+    font-size: 1em;
+    margin-bottom: 0.25em;
+  }
+}
+
 /* Publications table */
 .pub-table {
   font-size: 80%;
