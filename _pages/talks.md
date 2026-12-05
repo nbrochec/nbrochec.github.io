@@ -19,11 +19,6 @@ Paper presentation at international conferences are not included.
 </p>
 
 <p style="font-size: 90%;">
-<b>IPT~ and Somax2 Workshops at IRCAM Music Composition Cursus</b><br>
-<i>Taught to the students of the IRCAM Composition and Computer Music Cursus. Paris, France.</i>
-</p>
-
-<p style="font-size: 90%;">
 <b>Real-time Instrumental Playing Techniques Recognition and Beyond</b><br>
 <i>Presented during the bi-annual IRCAM Research Council. Invited figures: Yann LeCun (AMI Labs), Jonathan Berger (Stanford), Bertrand Braunschweig (INRIA), Thierry Dutoit (Mons University). Paris, France.</i>
 </p>
@@ -43,11 +38,6 @@ Paper presentation at international conferences are not included.
 <i>Presented at Seoul National University (SNU). Seoul, South Korea.</i>
 </p>
 
-<p style="font-size: 90%;">
-<b>Real-Time Recognition of Instrumental Gestures for Composition and Co-Creative Interaction</b><br>
-<i>Presented at Hanyang University. Seoul, South Korea.</i>
-</p>
-
 <h4>2025</h4>
 <p style="font-size: 90%;">
 <b>Real-Time Recognition of Instrumental Playing Techniques for Composition and CoCreative Interaction</b><br>
@@ -63,7 +53,7 @@ Paper presentation at international conferences are not included.
 
 <p style="font-size: 90%;">
 <b>Real-time Instrumental Playing Techniques Recognition and Somax2</b><br>
-<i>Presented at <a href="https://maxsummer2024.geidai.ac.jp/schedule/" target="_blank">Max Summer School 2024, Tokyo University of the Arts.Tokyo, Japan.</a></i>
+<i>Presented at <a href="https://maxsummer2024.geidai.ac.jp/schedule/" target="_blank">Max Summer School 2024, Tokyo University of the Arts. Tokyo, Japan.</a></i>
 </p>
 
 <p style="font-size: 90%;">
