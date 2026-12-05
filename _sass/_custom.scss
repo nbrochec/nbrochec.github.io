@@ -1,0 +1,48 @@
+/* Site-specific styles, shared by the night (main.scss) and day (main-light.scss) themes */
+
+/* Day/night toggle button in the masthead */
+.theme-toggle {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 1.1em;
+  padding: 0 0.75em;
+  color: inherit;
+  opacity: 0.8;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+/* Publications table */
+.pub-table {
+  font-size: 80%;
+  display: table;
+  width: 100%;
+
+  td {
+    vertical-align: top;
+  }
+
+  td.year {
+    white-space: nowrap;
+    font-weight: bold;
+  }
+
+  /* PDF / video / dataset / code icons */
+  td.links {
+    white-space: nowrap;
+    font-size: 1.15em;
+
+    a {
+      text-decoration: none;
+      margin-right: 0.4em;
+      opacity: 0.85;
+
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+}

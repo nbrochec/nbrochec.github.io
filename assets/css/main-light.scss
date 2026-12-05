@@ -1,0 +1,10 @@
+---
+# Light (day) version of the site, used by the day/night toggle
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/default"; // skin
+@import "minimal-mistakes"; // main partials
+@import "custom";

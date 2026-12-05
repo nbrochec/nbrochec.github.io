@@ -1,5 +1,38 @@
 <!-- start custom head snippets -->
 
+<!-- Day/night theme: night (main.css) or day (main-light.css).
+     Uses the visitor's saved choice, otherwise their system setting. -->
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var css = {
+      dark: '{{ "/assets/css/main.css" | relative_url }}',
+      light: '{{ "/assets/css/main-light.css" | relative_url }}'
+    };
+    var link = document.querySelector('link[rel="stylesheet"][href$="/assets/css/main.css"]');
+
+    function setIcon() {
+      var icon = document.getElementById('theme-icon');
+      if (icon) icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+    }
+    function apply() {
+      if (link) link.href = css[theme];
+      setIcon();
+    }
+
+    apply();
+    document.addEventListener('DOMContentLoaded', setIcon);
+
+    window.toggleTheme = function () {
+      theme = theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', theme); } catch (e) {}
+      apply();
+    };
+  })();
+</script>
+
 <!-- insert favicons. use https://realfavicongenerator.net/ -->
 
 <!-- end custom head snippets -->
