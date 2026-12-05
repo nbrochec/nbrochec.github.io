@@ -122,9 +122,6 @@ author:
   location         : "Tokyo, Japan"
   email            :
   links:
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:nicolas.brochec@pm.me"
     # - label: "Music Works"
     #   icon: "fas fa-fw fa-link"
     #   url: "https://nicolasbrochec.com"
