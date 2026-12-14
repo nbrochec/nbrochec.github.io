@@ -53,7 +53,7 @@ Paper presentation at international conferences are not included.
 <td class="year">2025</td>
 <td><b>Real-Time Recognition of Instrumental Playing Techniques for Composition and CoCreative Interaction</b></td>
 <td><i>Presented during <a href="https://improtech.ircam.fr/ikparis/pages/programme.html#lectures" target="_blank">Improtech 2025</a> at IRCAM. Paris, France.</i></td>
-<td class="links"></td>
+<td class="links"><a href="https://youtu.be/8BGwr2WaclM?t=8943" target="_blank" title="Video (YouTube)" aria-label="Video (YouTube)"><i class="fab fa-youtube"></i></a></td>
 </tr>
 <tr>
 <td class="year"></td>
